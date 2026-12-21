@@ -2,7 +2,7 @@ Drop your project screenshots, certificate scans, and gallery photos into this f
 
 Suggested filenames already referenced in the HTML comments:
 
-Projects (projects.html):
+Projects (/projects/):
 - paithala.png
 - kosero.png
 - hati.png
@@ -12,7 +12,7 @@ Projects (projects.html):
 - atm-sim.png
 - whatsapp-analysis.png
 
-Certificates (activities.html) — added:
+Certificates (/activities/) — added:
 - cert-linux-101.jpg
 - cert-blockchain-fellowship.jpg
 - cert-stem-influence.jpg
@@ -22,13 +22,13 @@ Certificates (activities.html) — added:
 - cert-asteroid-search.jpg
 - cert-supervised-learning.jpg
 
-DataCamp certificates (activities.html) — added:
+DataCamp certificates (/activities/) — added:
 - cert-supervised-learning.jpg
 - cert-datacamp-pandas.jpg
 - cert-datacamp-intermediate-python.jpg
 - cert-datacamp-intro-python.jpg
 
-Gallery (gallery.html):
+Gallery (/gallery/):
 - gallery-watson-2026.jpg
 - gallery-hackalite.jpg
 - gallery-nasa-spaceapps.jpg
